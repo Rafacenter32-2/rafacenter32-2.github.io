@@ -32,7 +32,7 @@
 <main class="flex flex-col items-center">
     <section class="box">
         <h1>
-            <img src="/Untitled.png" alt="" class="w-18 inline bg-white rounded-full p-[0.13rem]">
+            <img src="/Untitled.webp" alt="" class="w-18 inline bg-white rounded-full p-[0.13rem]">
             Rafacenter
         </h1>
         <p class="text-sm">{textos[lingua][0]}</p>

@@ -19,7 +19,7 @@ hr{@apply my-1 text-emerald-600 border-dotted border-t-3}
 body:has(#enable_background_1:empty){
     background-color: black;
     color: whitesmoke;
-    background-image: url("/Background.png");
+    background-image: url("/Background.webp");
     background-size: cover;
     background-position: center 30%;
     background-attachment: fixed;
