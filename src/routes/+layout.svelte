@@ -61,14 +61,14 @@
     <meta property="og:description" content={description} />
     <meta property="og:url" content={currentUrl} />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content={`${domain}/puffy.png`} />
+    <meta property="og:image" content={`${domain}/pfp.webp`} />
     <meta property="og:locale" content={lingua === "eng" ? "en_US" : "pt_BR"} />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Rafacenter | Official Website" />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={`${domain}/puffy.png`} />
+    <meta name="twitter:image" content={`${domain}/pfp.webp`} />
 
 </svelte:head>
 {@render children()}
