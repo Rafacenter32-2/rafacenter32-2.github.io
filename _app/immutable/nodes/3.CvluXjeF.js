@@ -1,4 +1,4 @@
-import{_ as S}from"../chunks/Cxlg6o2h.js";import{_ as k}from"../chunks/BJzCNrVG.js";import{a as h,f as x}from"../chunks/CtnFBxFW.js";import{G as z,K as p,J as D,M as q,i as B,O as t,$ as M,Q as o,T,m as l,R as P}from"../chunks/DWy9V7LJ.js";import{s as y}from"../chunks/BGTfESOo.js";import{e as R}from"../chunks/FZgVdTTV.js";import{h as G}from"../chunks/CE2o6xOs.js";import{s as w,p as J}from"../chunks/tvjxw-ef.js";import{r as K}from"../chunks/BLBC_Lu1.js";const Q=`---\r
+import{_ as S}from"../chunks/Cxlg6o2h.js";import{_ as k}from"../chunks/BJzCNrVG.js";import{a as h,f as x}from"../chunks/CtnFBxFW.js";import{G as z,K as p,J as D,M as q,i as B,O as t,$ as M,Q as o,T,m as l,R as P}from"../chunks/DWy9V7LJ.js";import{s as y}from"../chunks/BGTfESOo.js";import{e as R}from"../chunks/FZgVdTTV.js";import{h as G}from"../chunks/CE2o6xOs.js";import{s as w,p as J}from"../chunks/CpPGzrOz.js";import{r as K}from"../chunks/BtQry8Af.js";const Q=`---\r
 title: welcome! :D\r
 ---\r
 # welcome to my website :D\r
