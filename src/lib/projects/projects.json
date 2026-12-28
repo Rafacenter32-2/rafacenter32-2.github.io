@@ -16,6 +16,14 @@
                 "url":"https://github.com/Rafacenter32-2/pendolos",
                 "local":false,
                 "desc":"simulador de pendolo sem gravidade"
+            },
+            {
+                "id":2,
+                "title":"peças de xadrez bobinhas",
+                "image":"/xadrez.png",
+                "url":"https://github.com/Rafacenter32-2/silly-chess-pieces",
+                "local":false,
+                "desc":"tema customizado para as peças de xadrez"
             }
         ],
         "eng":[
@@ -34,6 +42,14 @@
                 "url":"https://github.com/Rafacenter32-2/pendolos",
                 "local":false,
                 "desc":"no-gravity pendulum simulator"
+            },
+            {
+                "id":2,
+                "title":"silly chess pieces",
+                "image":"/xadrez.png",
+                "url":"https://github.com/Rafacenter32-2/silly-chess-pieces",
+                "local":false,
+                "desc":"custom theme for lichess"
             }
         ]
     }
